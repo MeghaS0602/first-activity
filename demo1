@@ -1,0 +1,12 @@
+ 
+Tools - Selenium, Junit, TestNG, Appium, OWASP ZAP, Fortify, HP WebInspect, Cucumber
+ 
+Continuous Integration
+WhatsApp ( version 3.41.5 ) ------> upgraded to newer version 3.42
+ 
+Existing code base ( which is working well ) ---> you want to add new features ---> new code is developed ---> but if you want the new feature to be available to the end user --> we will have to integrate new code & old code ---> but there is a possibility that new code ma not be compatible with existing code
+ 
+to verify this, we validate new code thoroughly
+ 
+ 
+Compile -> Build -> package -> Unit Test -> Code Analysis -> Security Tests =====> if everything is fine, we will integrate old code & New code
